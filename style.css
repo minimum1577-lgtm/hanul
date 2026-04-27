@@ -1,0 +1,1098 @@
+article
+{
+	display: flex;
+	justify-content: cenetr;
+	align-items: center;
+}
+.entrance { background-color: gray;
+width: 30vw;
+height :30vh;
+position: absolute;
+top:30;
+left:0; 
+z-index: -1;}
+
+.door
+{background-color: #d3d3d3;
+	position: absolute;
+width: 50%;
+height:10%;
+top:30;
+right:40%;
+}
+
+
+.mat
+
+{background-color: blue;
+	position: absolute;
+width: 30%;
+height:30%;
+right :60%;
+top:45%; 
+border-radius: 50%;
+}
+
+.slip 
+{background-color:#f4c0c0;
+  position: absolute;
+  width: 8%;
+  height: 20%;
+  right:80%;
+  top : 15%;
+  border-radius: 25%;
+}
+
+.slips
+{background-color:#f4c0c0;
+  position: absolute;
+  width: 8%;
+  height: 20%;
+  right:90%;
+  top : 15%;
+  border-radius: 25%;
+}
+
+.slipss
+
+{background-color:#c17b7b;
+  position: absolute;
+  width: 8%;
+  height: 5%;
+  right:80%;
+  top : 17%;
+  border-radius: 25%;
+}
+
+.slipsss
+
+{background-color:#c17b7b;
+  position: absolute;
+  width: 8%;
+  height:5%;
+  right:90%;
+  top : 17%;
+  border-radius: 25%;
+}
+
+
+.slipd
+{background-color:#f4c0c0;
+  position: absolute;
+  width: 8%;
+  height: 20%;
+  left :50%;
+  top : 15%;
+  border-radius: 25%;
+}
+
+.slipdd
+{background-color:#f4c0c0;
+  position: absolute;
+  width: 8%;
+  height: 20%;
+  left:60%;
+  top : 15%;
+  border-radius: 25%;
+}
+
+.slipddd
+
+{background-color:#c17b7b;
+  position: absolute;
+  width: 8%;
+  height: 5%;
+  left:50%;
+  top : 17%;
+  border-radius: 25%;
+}
+
+.slipdddd
+
+{background-color:#c17b7b;
+  position: absolute;
+  width: 8%;
+  height:5%;
+ left:60%;
+  top : 17%;
+  border-radius: 25%;
+}
+
+
+
+
+ 
+.side{
+	background-color:#deb887;
+	width:20vw;
+	height:100vh;
+	position: absolute;
+	top:35%;
+	left:0vw;
+	 }
+
+.mirror 
+{background-color: #d9d9d9;
+width:7%;
+	height:13%;
+	position: absolute;
+	top:40;
+	left:0vw;}
+
+
+	.fan 
+{background-color:white;
+width:13%;
+	height:13%;
+	position: absolute;
+	top:1%;
+	left:5vw;
+ border-radius:50% }
+
+
+	.bookshelf
+{background-color: #835b3e;
+width:33%;
+	height:35%;
+	position: absolute;
+	top:17%;
+	left:0vw;}
+
+	.bookshelfs
+{background-color: #835b3e;
+width:33%;
+	height:35%;
+	position: absolute;
+	top:47%;
+	left:0vw;}
+
+	.book
+{background-color: #f67ea2;
+width:20%;
+	height:2%;
+	position: absolute;
+	top:20%;
+	left:0vw;}
+
+	.books
+{background-color: #b4ef70;
+width:20%;
+	height:2%;
+	position: absolute;
+	top:30%;
+	left:0vw;}
+
+.bookss
+{background-color: #70efc9;
+width:20%;
+	height:2%;
+	position: absolute;
+	top:22%;
+	left:0vw;}
+
+.booksss
+{background-color: #f67ea2;
+width:20%;
+	height:2%;
+	position: absolute;
+	top:24%;
+	left:0vw;}
+
+	.bookssss
+{background-color: #b4ef70;
+width:20%;
+	height:2%;
+	position: absolute;
+	top:28%;
+	left:0vw;}
+
+.booksssss
+{background-color: #70efc9;
+width:20%;
+	height:2%;
+	position: absolute;
+	top:26%;
+	left:0vw;}
+
+
+
+
+
+
+
+
+.drink
+
+{background-color: #b8f5f5;
+width:20%;
+	height:10%;
+	position: absolute;
+	top:70%;
+	left:8vw;}
+
+	.drinks
+
+{background-color: #0fab0f;
+width:5%;
+	height:2%;
+	position: absolute;
+	top:73%;
+	left:8.5vw;
+border-radius: 50%;
+border-style: solid;
+border-color:#0a441a;
+}
+
+.drinkss
+
+{background-color:#0fab0f;
+width:5%;
+	height:2%;
+	position: absolute;
+	top:70%;
+	left:8.5vw;
+border-radius: 50%;
+border-style: solid;
+border-color:#0a441a;}
+
+.drinksss
+
+{background-color:#0fab0f;
+width:5%;
+	height:2%;
+	position: absolute;
+	top:76%;
+	left:8.5vw;
+border-radius: 50%;
+border-style: solid;
+border-color:#0a441a;}
+
+.drinkssss
+
+{background-color:#0fab0f;
+width:5%;
+	height:2%;
+	position: absolute;
+	top:76%;
+	left:10vw;
+border-radius: 50%;
+border-style: solid;
+border-color:#0a441a;}
+
+.drinksssss{
+	background-color: #0fab0f;
+width:5%;
+	height:2%;
+	position: absolute;
+	top:73%;
+	left:10vw;
+border-radius: 50%;
+border-style: solid;
+border-color:#0a441a; }
+
+.drinkssssss {
+
+background-color:#0fab0f;
+width:5%;
+	height:2%;
+	position: absolute;
+	top:70%;
+	left:10vw;
+border-radius: 50%;
+border-style: solid;
+border-color:#0a441a; }
+
+.boxs
+{
+background-color:#f2eab5;
+width:20%;
+	height:10%;
+	position: absolute;
+	top:30%;
+	left:8vw;
+	border-radius: 20%;
+}
+
+.boxss
+{
+background-color:#f2eab5;
+width:20%;
+	height:10%;
+	position: absolute;
+	top:18%;
+	left:8vw;
+border-radius: 20%;}
+
+
+
+
+
+
+
+
+
+.sides{background-color: #deb887;
+	width:45vw ;
+	height: 30vh;
+	position: absolute ;
+	top:30;
+	left:25vw;}
+
+
+	.icebox  {background-color: #3aeef7;
+	width:25vw ;
+	height: 17vh;
+	position: absolute ;
+	top:33%;
+	left:5vw;
+border-radius: 20%}
+
+.bookshelfss
+
+{background-color: #835b3e;
+	
+width : 35%;
+height :25%;
+position: absolute;}
+
+.bookshelfsss
+
+{ background-color: #835b3e;
+	
+width :35%;
+height :25%;
+position: absolute;
+left:37%; }
+
+.set
+
+{background-color: #fcfcfc;
+	
+width : 8%;
+height :8%;
+position: absolute;
+left:10%;
+border-radius: 50%}
+
+
+.sets
+
+{background-color: #dededc;
+	
+width : 8%;
+height :8%;
+position: absolute;
+left:20%;
+border-radius: 50%}
+
+
+
+
+.setss
+
+{background-color: #ede8dd;
+	
+width : 8%;
+height :8%;
+position: absolute;
+left::5%;
+border-radius: 50%}
+
+.setsss
+
+{background-color: #e5e52e;
+	
+width : 8%;
+height :8%;
+position: absolute;
+left:40%;
+border-radius: 50%}
+
+
+
+
+
+
+
+
+
+.bookshelfsss
+
+{background-color: #835b3e;
+	
+width : 35%;
+height :25%;
+position: absolute;
+left:37%;}
+
+.sofa
+
+{background-color:#f79707;
+width: 15%;
+height: 50%;
+position: absolute;
+right :5%;
+top:30%;}
+
+.sofas
+{background-color:#fbba64;
+width: 15%;
+height: 10%;
+position: absolute;
+right :5%;
+top:30%;}
+
+.sofasz
+{background-color:#fbba64;
+width: 15%;
+height: 10%;
+position: absolute;
+right :5%;
+top:70%;}
+
+.sofazz
+{background-color:#fbba64;
+width: 3%;
+height: 50%;
+position: absolute;
+right :5%;
+top:30%;}
+
+
+.doll
+{background-color:#fcfcfc;
+width: 10%;
+height: 7%;
+position: absolute;
+right :7%;
+top:40%;
+border-radius: 50%;
+border-style: solid;
+border-color:#9f9c9c ;
+}
+
+
+.box
+
+{background-color: #fae9bc;
+	
+width : 15%;
+height :25%;
+position: absolute;
+left:80%;}
+
+
+.snack
+{background-color:#b67336;
+width: 10%;
+height: 7%;
+position: absolute;
+right :7%;
+top:3%;
+border-radius: 50%;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+	.e { 
+
+	
+     	background-color:#deb887;
+	width:57vw;
+	height:100vh;
+	position: absolute;
+	top:35%;
+	left: 13%;
+
+
+	 }
+
+	 .table
+	 {
+	 	background-color: #ca8b39 ;
+	 	width:10vw;
+	height:50vh;
+	position: absolute;
+	top:25%;
+	left:30%;
+	
+	 }
+
+	 .line
+	 {
+	 	background-color: #553e20;
+	 	width:15vw;
+	height:0.5vh;
+	position: absolute;
+	top:22%;
+	left:25%;
+	 }
+
+	 .lines
+
+
+	  {
+	 	background-color: #553e20;
+	 	width:15vw;
+	height:0.5vh;
+	position: absolute;
+	top:20%;
+	left:25%;
+	 }
+
+
+	 .linesss
+
+
+	  {
+	 	background-color: #553e20;
+	 	width:15vw;
+	height:0.5vh;
+	position: absolute;
+	top:18%;
+	left:25%;
+	 }
+
+	 .linessss
+
+
+	  {
+	 	background-color: #553e20;
+	 	width:15vw;
+	height:0.5vh;
+	position: absolute;
+	top:16%;
+	left:25%;
+	 }
+
+
+	 .linesssss
+
+
+	  {
+	 	background-color: #553e20;
+	 	width:15vw;
+	height:0.5vh;
+	position: absolute;
+	top:24%;
+	left:25%;
+	 }
+
+	 .linessssss
+
+
+	  {
+	 	background-color: #553e20;
+	 	width:15vw;
+	height:0.5vh;
+	position: absolute;
+	top:26%;
+	left:25%;
+	 }
+
+	 	 .linesssssss
+
+
+	  {
+	 	background-color: #553e20;
+	 	width:15vw;
+	height:0.5vh;
+	position: absolute;
+	top:28%;
+	left:25%;
+	 }
+
+	 .ban
+
+	 { background-color:#d2d1cf;
+	 	width:10vw;
+	height:10vh;
+	position: absolute;
+	top:28%;
+	left:5%;
+	border-radius: 20%;
+	border-style: solid;
+	border-color:#8a877e
+	 }
+
+	  .bans
+
+	 { background-color:#d2d1cf;
+	 	width:10vw;
+	height:10vh;
+	position: absolute;
+	top:38%;
+	left:5%;
+	border-radius: 20%;
+	border-style: solid;
+	border-color:#8a877e
+	 }
+
+	 	  .banss
+
+	 { background-color:#d2d1cf;
+	 	width:10vw;
+	height:10vh;
+	position: absolute;
+	top:48%;
+	left:5%;
+	border-radius: 20%;
+	border-style: solid;
+	border-color:#8a877e
+	 } 
+
+	 	 	  .bansss
+
+	 { background-color:#d2d1cf;
+	 	width:10vw;
+	height:10vh;
+	position: absolute;
+	top:58%;
+	left:5%;
+	border-radius: 20%;
+	border-style: solid;
+	border-color:#8a877e
+	 } 
+
+	  .band
+
+	 { background-color:#d2d1cf;
+	 	width:10vw;
+	height:10vh;
+	position: absolute;
+	top:58%;
+	left:55%;
+	border-radius: 20%;
+	border-style: solid;
+	border-color:#8a877e
+	 }
+
+	  .bands
+
+	 { background-color:#d2d1cf;
+	 	width:10vw;
+	height:10vh;
+	position: absolute;
+	top:48%;
+	left:55%;
+	border-radius: 20%;
+	border-style: solid;
+	border-color:#8a877e
+	 }
+	  .bandss
+
+	 { background-color:#d2d1cf;
+	 	width:10vw;
+	height:10vh;
+	position: absolute;
+	top:38%;
+	left:55%;
+	border-style: solid;
+	border-color:#8a877e ;
+	border-radius: 20%;
+	 }
+	  .bandsss
+
+	 { background-color:#d2d1cf;
+	 	width:10vw;
+	height:10vh;
+	position: absolute;
+	top:28%;
+	left:55%;
+	border-radius: 20%;
+	border-style: solid;
+	border-color:#8a877e
+	 }
+
+	 .tissue
+	 { background-color:#fcfcfc;
+	 	width:5vw;
+	height:5vh;
+	position: absolute;
+	top:35%;
+	left:34%;
+	border-radius: 50%;}
+
+	.tissues
+	 { background-color:#ca8b39 ;
+	 	width:2vw;
+	height:2vh;
+	position: absolute;
+	top:36.5%;
+	left:36.5%;
+	border-radius: 50%;}
+
+
+
+	.sin {
+background-color:#e8cf6d;
+	width: 5vw;
+	height: 5vh;
+	position: absolute;
+	top:50%;
+	left:36% ;
+	border-radius: 10%;
+	transform: rotate(125deg);
+
+}   
+
+.sins{
+background-color:#af8a44;
+	width: 0.7vw;
+	height: 3vh;
+	position: absolute;
+	top:49%;
+	left:41% ;
+	border-radius: 10%;
+	transform: rotate(305deg);
+
+}  
+
+
+
+.sinss {
+	background-color:#815303 ;
+	width: 5.0vw;
+	height: 0.7vh;
+	position: absolute;
+	top:53.4%;
+	left:38% ;
+	border-radius: 10%;
+	transform: rotate(125deg);
+}
+
+
+.min
+
+	 { background-color:#d2d1cf;
+	 	width:10vw;
+	height:10vh;
+	position: absolute;
+	top:80%;
+	left:40%;
+	border-radius: 20%;
+	border-style: solid;
+	border-color:#8a877e
+	 }
+
+	 .mins
+
+	 { background-color:#d2d1cf;
+	 	width:10vw;
+	height:10vh;
+	position: absolute;
+	top:80%;
+	left:22%;
+	border-radius: 20%;
+	border-style: solid;
+	border-color:#8a877e
+	 }
+
+
+.board
+
+{background-color: #f6f7df;
+	width:3vw;
+	height:70vh;
+	position: absolute;
+	top: 10%;
+	right:2%;
+	border-radius: 0%;
+	border-style: solid;
+	border-color:#88882d;
+}
+.con{
+background-color:  #fcfcfc;
+	width:3vw; 
+	height:10vh; 
+	position: absolute;
+	left:0vw;
+    top:85%;
+    border-radius: 0%;
+    transform: rotate(135deg);
+     }   
+
+     .cons{
+background-color:black;
+	width:2vw; 
+	height:2vh; 
+	position: absolute;
+	left:0.9vw;
+    top:90%;
+    border-radius: 50%;
+    transform: rotate(135deg);
+     }   
+
+      .conss{
+background-color:black;
+	width:2vw; 
+	height:2vh; 
+	position: absolute;
+	left:2.1vw;
+    top:92%;
+    border-radius: 50%;
+    transform: rotate(135deg);
+     }   
+
+.consss{
+background-color:black;
+	width:2vw; 
+	height:2vh; 
+	position: absolute;
+	left:-0.3vw;
+    top:88%;
+    border-radius: 50%;
+    transform: rotate(135deg);
+     }
+
+
+     
+ .mats
+
+	 { background-color:#3a6970;
+	 	width:10vw;
+	height:10vh;
+	position: absolute;
+	top:7%;
+	left:65%;
+	border-radius: 20%;
+	border-style: solid;
+	border-color:#8a877e
+	 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	 
+
+
+
+
+
+
+.tables
+{
+	background-color: #906731 ;
+	width: 15vw;
+	height: 15vh;
+	position: absolute;
+	top:15%;
+	left:25% ;
+	border-radius: 10%;
+}
+
+
+
+
+
+
+
+
+.sidess {background-color:#deb887;
+	width:70vw;
+	height: 30vh;
+	position: absolute;
+	left:0vw;
+     top:130%;}   
+
+     .sofass {
+     background-color: #43adc0;
+	width:20vw;
+	height: 10vh;
+	position: absolute;
+	left:15vw;
+     top:40%;}   
+
+   .sofal{
+     background-color: #3590a0;
+	width:2vw;
+	height: 10vh;
+	position: absolute;
+	left:35vw;
+     top:40%;
+     border-radius: 10%;
+     }   
+
+   .sofar{
+     background-color: #3590a0;
+	width:2vw;
+	height: 10vh;
+	position: absolute;
+	left:15vw;
+     top:40%;
+     border-radius: 10%;
+     }   
+
+     .sofac{
+     background-color: #1b478a;
+	width:22vw;
+	height: 3vh;
+	position: absolute;
+	left:15vw;
+     top:70%;
+     border-radius: 10%;
+     }   
+     
+
+     .sofasss {
+     background-color: #43adc0;
+	width:20vw;
+	height: 10vh;
+	position: absolute;
+	left:40vw;
+     top:40%;}   
+
+   .sofasd{
+     background-color: #3590a0;
+	width:2vw;
+	height: 10vh;
+	position: absolute;
+	left:40vw;
+     top:40%;
+     border-radius: 10%;
+     }   
+
+   .sofasdd{
+     background-color: #3590a0;
+	width:2vw;
+	height: 10vh;
+	position: absolute;
+	left:60vw;
+     top:40%;
+     border-radius: 10%;
+     }   
+
+
+     .sofasddd{
+
+     background-color:  #1b478a;
+	width:22vw; 
+	height: 3vh; 
+	position: absolute;
+	left:40vw;
+    top:70%;
+    border-radius: 10%;
+     }
+
+
+     .refrigerator{
+
+     background-color:  #fcfcfc;
+	width:10vw; 
+	height:15vh; 
+	position: absolute;
+	left:2vw;
+    top:0%;
+    border-radius: 10%;
+     }
+
+.air{
+
+     background-color:  #fcfcfc;
+	width:5vw; 
+	height:12vh; 
+	position: absolute;
+	right:2vw;
+    top:0%;
+    border-radius: 10%;
+     }
+
+    .airs{
+
+     background-color:  #fcfcfc;
+	width:3vw; 
+	height:10vh; 
+	position: absolute;
+	right:2vw;
+    top:1%;
+    border-radius: 10%;
+    border-style: solid;
+    border-color: gray;
+
+     }
+
+   .blanket {
+     background-color: #e8d9fd;
+	width:5vw;
+	height: 5vh;
+	position: absolute;
+	left:20vw;
+     top:40%;
+     border-radius: 20%}  
+
+
+   .dollss 
+   {background-color: #fcfcfc;
+	width:5vw;
+	height: 5vh;
+	position: absolute;
+	left:45vw;
+     top:43%;
+     border-radius:50% 
+
+}
+
+     .curt 
+
+     {background-color: #e6f5ca;
+	width:65vw;
+	height: 3vh;
+	position: absolute;
+	left:3vw;
+     top:90%;
+      
+
+}
+
+
+
+
+
+
+
+   
+     
+
+     
+
+     
+     
+     
+
+    
+
+
+
+
+     
+
+
+
+
+
+
+
+	
